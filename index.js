@@ -26,5 +26,4 @@ let stringCombinado2 = transformarArrayDeNumerosAUnSoloString(arrCombinado2, '|'
 
 // escribo los resultados en archivos de salida
 escribirTextoEnArchivo('./out/resultadoCombinado1.out', stringCombinado1, true)
-escribirTextoEnArchivo('./out/resultadoCombinado2.out', stringCombinado2, false)
 escribirTextoEnArchivo('./out/resultadoCombinado2.out', stringCombinado2, true)
